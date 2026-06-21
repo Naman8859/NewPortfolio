@@ -1,16 +1,96 @@
-# React + Vite
+# 🚀 Naman Singh Chauhan - Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website built with **React.js** and **Vite** to showcase my skills, projects, and journey as a Frontend Developer.
 
-Currently, two official plugins are available:
+## 🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Responsive Navigation Bar
+* Modern Hero Section
+* Skills Showcase
+* Portfolio / Projects Section
+* Contact Section
+* Clean UI Design
+* React Router Navigation
+* Component-Based Architecture
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* React Router DOM
+* CSS3
+* JavaScript (ES6+)
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+src
+├── assets
+├── components
+│   ├── Navbar
+│   ├── Introduction
+│   ├── Skills
+│   ├── Portfolio
+│   └── Blog
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## ⚡ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Naman8859/NewPortfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd NewPortfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+## 🎯 Current Status
+
+This portfolio is currently under active development.
+
+Completed:
+
+* Navbar
+* Hero Section
+* Project Structure Setup
+* Routing Setup
+
+Upcoming:
+
+* Skills Section
+* Projects Showcase
+* Contact Form
+* Animations (GSAP)
+* Responsive Design Improvements
+* Deployment
+
+## 👨‍💻 Author
+
+**Naman Singh Chauhan**
+
+Frontend Developer | React Learner
+
+GitHub: https://github.com/Naman8859
+
+---
+
+⭐ If you like this project, consider giving it a star.
